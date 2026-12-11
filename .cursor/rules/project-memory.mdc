@@ -1,0 +1,19 @@
+---
+description: Project Memory OS protocol for AI-assisted development
+alwaysApply: true
+---
+
+Follow the repository root `AGENTS.md` as the canonical project memory protocol.
+
+Before substantial work:
+1. Read `docs/memory/INDEX.md`, `PROJECT.md`, and `CURRENT_STATE.md`.
+2. Retrieve only relevant module docs, ADRs, knowledge entries, and episodes.
+3. Verify important remembered claims against current code and tests.
+
+After substantial work:
+1. Decide whether an Episode, ADR, or Knowledge entry is warranted.
+2. Update affected module docs and `CURRENT_STATE.md`.
+3. Update `INDEX.md` when the memory inventory changes.
+4. Report what changed, the evidence, and what remains unverified.
+
+Never store secrets. Never silently overwrite historical decisions. Do not promote assumptions to verified knowledge.
